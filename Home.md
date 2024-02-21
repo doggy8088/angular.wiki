@@ -8,12 +8,12 @@ cd angular
 docker run -it --rm -p 4300:4300 -v "$(PWD):/usr/src/app/angular" -w /usr/src/app -p 4200:4200 node:18.18.2-buster bash
 ```
 
-```ps1
+```sh
 cd /usr/src/app/angular
 yarn
 ```
 
-```ps1
+```sh
 yarn docs:build
 ```
 
