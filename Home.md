@@ -63,7 +63,7 @@ architect(
 )
 ```
 
-啟動開發伺服器
+啟動開發伺服器，這樣才可以從容器外連到容器內的開發伺服器。
 
 ```sh
 yarn docs
@@ -82,15 +82,13 @@ yarn docs:build
 ## 複製產出檔案出來
 
 ```ps1
-docker cp adev:/usr/src/app/angular/dist/bin/adev/build/browser g:\Projects\adev_output
-cd g:\Projects\adev_output
-
 npm i -g lite-server
 
+docker cp adev:/usr/src/app/angular/dist/bin/adev/build/browser g:\Projects\adev_output
+
+cd g:\Projects\adev_output
 lite-server
 ```
-
-產出網站: `g:\Projects\angular\dist\bin\adev\build\browser`
 
 ## 其他注意事項
 
