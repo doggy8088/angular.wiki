@@ -1,5 +1,7 @@
 > 注意: `adev` 網站無法在 Windows 環境建置，一定要在 macOS/Linux 環境下才能建置成功，所以不能把整個 Repo 都掛進去。
 
+> 我主要的開發環境為 Windows，所以我直接跑在 Linux container 中，然後從 Windows 測試。
+
 ## 先建立開發環境所需的 Image
 
 ```ps1
