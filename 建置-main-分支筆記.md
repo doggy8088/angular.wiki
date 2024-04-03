@@ -7,7 +7,7 @@ docker run -it --rm --name=adev -w /usr/src/app -p 4200:4200 node:18.18.2-buster
 ```
 
 ```sh
-git clone https://github.com/doggy8088/angular.git --depth=1 -b 17.2.x-zh-Hant
+git clone https://github.com/doggy8088/angular.git --depth=1 -b main
 cd angular
 yarn
 ```
