@@ -46,7 +46,7 @@ apt update
 apt install -y vim
 ```
 
-修改容器中 `/usr/src/app/angular/adev/BUILD.bazel` 的內容，然後加入 `"--host=0.0.0.0",` 設定到 `args` 參數中： 
+修改容器中 `/usr/src/app/angular/adev/BUILD.bazel` 的內容，然後加入 `"--host=0.0.0.0",` 設定到 `name = "serve"` 的 `args` 參數中： 
 
 ```bazel
 architect(
@@ -58,11 +58,7 @@ architect(
         "--watch",
         "--host=0.0.0.0",
     ],
-    chdir = package_name(),
-    data = APPLICATION_DEPS + [
-        ":application_files_bin",
-    ],
-)
+    ...
 ```
 
 啟動開發伺服器，這樣才可以從容器外連到容器內的開發伺服器。
@@ -70,6 +66,8 @@ architect(
 ```sh
 yarn docs
 ```
+
+從本機瀏覽網頁：<http://localhost:4200>
 
 ## 建置文件網站
 
